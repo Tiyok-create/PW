@@ -1,161 +1,190 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BRIGHT TRAVEL</title>
+    <title>BRIGHT TRAVEL - Pemesanan Tiket Bis Online</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body id="halaman-utama">
-    <header>
-        <h2>Bright Travel</h2>
-    </header>
 
     <header class="navbar">
-    <div class="logo">BRIGHT TRAVEL</div>
-
-    <nav class="nav-menu">
-     <a href="#beranda">Beranda</a>
-     <a href="#fasilitas">Fasilitas</a>
-     <a href="#rute">Rute</a>
-     <a href="#pembayaran">Pembayaran</a>
-    </nav>
-
+        <div class="logo">BRIGHT<span>TRAVEL</span></div>
+        <nav class="nav-menu">
+            <a href="#beranda">Beranda</a>
+            <a href="#fasilitas">Fasilitas</a>
+            <a href="#rute">Rute</a>
+            <a href="#pembayaran">Pembayaran</a>
+        </nav>
+        <button type="button" id="tombol-tema" class="btn-theme-top">🌙 Mode Malam</button>
     </header>
 
-   <div id="beranda" class="grid-pengenalan">
-        <div class="kolom-foto">
-            <img src="Bis.png" alt="Foto Bis Nusantara" width="100%">
-        </div>
-        <div class="kolom-teks">
-         <h3>Pemesanan Tiket Bis Online Terpercaya hanya di Bright Travel</h3>
-        <p>Selamat datang di <b>Bright Travel</b>. Kami menyediakan perjalanan yang
-        Aman, Nyaman, dan Tepat Waktu.</p>
-    </div>
-</div>
+    <main class="container">
+        <section id="beranda" class="section grid-pengenalan">
+            <div class="kolom-foto">
+                <div class="img-wrapper">
+                    <img src="Bis.png" alt="Foto Bis Nusantara">
+                </div>
+            </div>
+            <div class="kolom-teks">
+                <span class="badge-glow">✨ Official Travel Partner</span>
+                <h1 class="hero-title">Pemesanan Tiket Bis Online Terpercaya</h1>
+                <p>Nikmati perjalanan antarkota dengan armada executive yang <b>Aman</b>, <b>Nyaman</b>, dan <b>Tepat Waktu</b>.</p>
+                <a href="#pembayaran" class="btn-cta">Pesan Tiket Sekarang →</a>
+            </div>
+        </section>
 
-    <div style="display: flex; flex-direction: column; align-items: center; text-align: center; width: 100%;">
-   <div id="fasilitas" style="display: flex; justify-content: center; align-items: flex-start; gap: 80px; width: 100%; padding: 40px 20px; box-sizing: border-box;">
-        
-        
-        <div style="text-align: left;">
-            <h3 style="margin-top: 0;">Fasilitas Bis ku</h3>
-            <ul>
-                <li>Full AC & Musik</li>
-                <li>Selimut & Bantal</li>
-                <li>Kursi Sleeper</li>
-                <li>Makan 1 kali & Snack
+        <section id="fasilitas" class="section">
+            <h2 class="section-title">Fasilitas & Jajanan Premium</h2>
+            <div class="fasilitas-grid">
+                <div class="fasilitas-card">
+                    <div class="card-icon">🚌</div>
+                    <h3>Fasilitas Bis Ku</h3>
                     <ul>
-                        <li>Air Mineral</li>
-                        <li>Roti Coklat</li>
+                        <li>Full AC & Musik</li>
+                        <li>Selimut & Bantal Clean Wrap</li>
+                        <li>Kursi Sleeper Ergonomis</li>
+                        <li>Makan 1x & Snack Box:
+                            <ul>
+                                <li>Air Mineral Premium</li>
+                                <li>Roti Coklat Lezat</li>
+                            </ul>
+                        </li>
                     </ul>
-                </li>
-            </ul>
-        </div>
+                </div>
 
-    
-        <div style="text-align: left;">
-            <h3 style="margin-top: 0;">Sedia Jajanan selama perjalanan</h3>
-            <ul>
-                <li>Snack Ringan</li>
-                <li>Kopi & Teh</li>
-                <li>Nasi Goreng</li>
-                <li>Pop Mie
+                <div class="fasilitas-card">
+                    <div class="card-icon">☕</div>
+                    <h3>Jajanan Perjalanan</h3>
                     <ul>
-                        <li>Goreng</li>
-                        <li>Kuah</li>
+                        <li>Snack Ringan Asli</li>
+                        <li>Kopi Seduh & Teh Hangat</li>
+                        <li>Nasi Goreng Spesial</li>
+                        <li>Pop Mie Instant:
+                            <ul>
+                                <li>Varian Goreng</li>
+                                <li>Varian Kuah</li>
+                            </ul>
+                        </li>
                     </ul>
-                </li>
-            </ul>
-        </div>
+                </div>
+            </div>
 
-    </div>
+            <div class="gallery-grid">
+                <div class="gallery-card">
+                    <img src="sleper.png" alt="Type Bis Sleeper">
+                    <div class="img-overlay"><span>Sleeper Luxury Class</span></div>
+                </div>
+                <div class="gallery-card">
+                    <img src="pantry.png" alt="Pantry Bis">
+                    <div class="img-overlay"><span>Mini Pantry Onboard</span></div>
+                </div>
+            </div>
+        </section>
 
-    <img src="sleper.png" alt="Type Bis Sleeper" width="350">
-    <img src="pantry.png" alt="pantry bis" width="350">
-    
-    <h3 id="rute">Rute & Jadwal Keberangatan</h3>
-    <table border="1" cellpadding="5">
-    <tr>
-        <th>No</th>
-        <th>Rute Tujuan</th>
-        <th>Jam Keberangkatan</th>
-        <th>Harga Tiket</th>
-    </tr>
-    <tr>
-        <td>1</td>
-        <td>Solo - Jakarta</td>
-        <td>15:00 WIB</td>
-        <td>Rp 250.000</td>
-    </tr>
-    <tr>
-        <td>2</td>
-        <td>Solo - Surabaya</td>
-        <td>19:00 WIB</td>
-        <td>Rp 180.000</td>
-    </tr>
-    <tr>
-        <td>3</td>
-        <td>Solo - Bali</td>
-        <td>17:25 WIB</td>
-        <td>Rp 1.780.000</td>
-    </tr>
-    <tr>
-        <td>4</td>
-        <td>Solo - Bali - Balikpapan</td>
-        <td>11:55 WIB</td>
-        <td>Rp 2.310.000</td>
-    </tr>
-     <tr>
-        <td>5</td>
-        <td>Solo - Jakarta</td>
-        <td>05:15 WIB</td>
-        <td>Rp 675.000</td>
-    </tr>
-   
-    <tr>
-    <td colspan="4" style="text-align: center;">Jadwal dapat berubah sewaktu-waktu</td>
-    </tr>
+        <section id="rute" class="section">
+            <h2 class="section-title">Rute & Jadwal Keberangkatan</h2>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Rute Tujuan</th>
+                            <th>Jam Keberangkatan</th>
+                            <th>Harga Tiket</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td><b>Solo - Jakarta</b></td>
+                            <td><span class="badge-time">15:00 WIB</span></td>
+                            <td><span class="harga">Rp 750.000</span></td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td><b>Solo - Surabaya</b></td>
+                            <td><span class="badge-time">19:00 WIB</span></td>
+                            <td><span class="harga">Rp 580.000</span></td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td><b>Solo - Bali</b></td>
+                            <td><span class="badge-time">17:25 WIB</span></td>
+                            <td><span class="harga">Rp 1.780.000</span></td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td><b>Solo - Bali - Balikpapan</b></td>
+                            <td><span class="badge-time">11:55 WIB</span></td>
+                            <td><span class="harga">Rp 2.310.000</span></td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td><b>Solo - Jakarta</b></td>
+                            <td><span class="badge-time">05:15 WIB</span></td>
+                            <td><span class="harga">Rp 675.000</span></td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="4" class="table-footer-text">📌 Jadwal & harga tiket dapat berubah sewaktu-waktu sesuai ketentuan perjalanan.</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
 
-    </table>
+        <section id="pembayaran" class="section">
+            <h2 class="section-title">Formulir Pemesanan Tiket</h2>
+            <div class="form-card">
+                <form>
+                    <div class="form-group">
+                        <label for="nama">Nama Lengkap Penumpang</label>
+                        <input type="text" id="nama" name="nama" placeholder="Contoh: Budi Santoso">
+                    </div>
 
-    <h3 id="pembayaran">Formulir Pemesanan Tiket</h3>
-    <form>
-    <label for="nama">Nama Lengkap Penumpang:</label><br>
-    <input type="text" id="nama" name="nama"><br><br>
+                    <div class="form-group">
+                        <label for="pilihan-rute">Pilih Rute & Jadwal Keberangkatan</label>
+                        <select id="pilihan-rute" name="rute">
+                            <option value="1">Solo - Jakarta (15:00 WIB) - Rp 250.000</option>
+                            <option value="2">Solo - Surabaya (19:00 WIB) - Rp 180.000</option>
+                            <option value="3">Solo - Bali (17:25 WIB) - Rp 1.780.000</option>
+                            <option value="4">Solo - Bali - Balikpapan (11:55 WIB) - Rp 2.310.000</option>
+                            <option value="5">Solo - Jakarta (05:15 WIB) - Rp 675.000</option>
+                        </select>
+                    </div>
 
-  <!--  Option Rute & Jadwal -->
-    <label for="rute">Pilih Rute & Jadwal Keberangkatan:</label><br>
-  <select id="rute" name="rute">
-    <option value="1">Solo - Jakarta (15:00 WIB) - Rp 250.000</option>
-    <option value="2">Solo - Surabaya (19:00 WIB) - Rp 180.000</option>
-    <option value="3">Solo - Bali (17:25 WIB) - Rp 1.780.000</option>
-    <option value="4">Solo - Bali - Balikpapan (11:55 WIB) - Rp 2.310.000</option>
-    <option value="5">Solo - Jakarta (05:15 WIB) - Rp 675.000</option>
-  </select><br><br>
+                    <div class="form-group">
+                        <label for="jumlah">Jumlah Tiket</label>
+                        <input type="number" id="jumlah" name="jumlah" min="1" placeholder="Masukkan jumlah tiket" oninput="this.value = Math.abs(this.value)">
+                    </div>
 
-    <label for="jumlah">Jumlah Tiket:</label><br>
-    <input type="number" id="jumlah" name="jumlah"><br><br>
+                    <div class="form-group">
+                        <label for="metode">Metode Pembayaran</label>
+                        <select id="metode" name="metode">
+                            <option value="transfer">Transfer Bank (BCA / Mandiri)</option>
+                            <option value="ewallet">E-Wallet (Gopay / OVO / Dana)</option>
+                            <option value="cash">Cash / Bayar di Agen</option>
+                            <option value="qris">QRIS (Scan Serbaguna)</option>
+                        </select>
+                    </div>
 
-  <label for="metode">Metode Pembayaran:</label><br>
-    <select id="metode" name="metode">
-        <option value="transfer">Transfer Bank</option>
-        <option value="ewallet">E-Wallet</option>
-        <option value="cash">Cash</option>
-        <option value="qris">QRIS</option>
-    </select><br><br>
+                    <input type="button" id="tombol-pesan" class="btn-submit-glow" value="Pesan Sekarang">
+                </form>
+            </div>
+        </section>
 
-        <input type="button" id="tombol-pesan" value="Pesan Sekarang" style="background-color: orange;">
-        <br><br>
-        <button type="button" id="tombol-tema">Ubah ke Mode Malam</button>
-    </form>
-
-    <hr>
-    <h3>Informasi Tambahan</h3>
-    <p>
-        Untuk mengecek lokasi agen resmi kami, Anda dapat mengunjungi
-        <a href="@tiyokygy" target="_blank">Instagram Agen Kami</a>.
-    </p>
+        <footer class="footer-info">
+            <h3>Informasi & Layanan Pelanggan</h3>
+            <p>Untuk verifikasi keberangkatan atau lokasi agen resmi, kunjungi 
+                <a href="https://instagram.com" target="_blank">Instagram Official (@tiyokygy)</a>.
+            </p>
+        </footer>
+    </main>
 
     <script src="script.js"></script>
 </body>
