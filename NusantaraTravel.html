@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BRIGHT TRAVEL</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="halaman-utama">
+    <header>
+        <h2>Bright Travel</h2>
+    </header>
+    <div class="grid-pengenalan">
+        <div class="kolom-foto">
+            <img src="Bis.png" alt="Foto Bis Nusantara" width="100%">
+        </div>
+        <div class="kolom-teks">
+         <h3>Pemesanan Tiket Bis Online Terpercaya hanya di Bright Travel</h3>
+        <p>Selamat datang di <b>Bright Travel</b>. Kami menyediakan perjalanan yang
+        Aman, Nyaman, dan Tepat Waktu.</p>
+    </div>
+</div>
+
+    <div style="display: flex; flex-direction: column; align-items: center; text-align: center; width: 100%;">
+    <div style="display: flex; justify-content: center; align-items: flex-start; gap: 80px; width: 100%; padding: 40px 20px; box-sizing: border-box;">
+        
+        
+        <div style="text-align: left;">
+            <h3 style="margin-top: 0;">Fasilitas Bis ku</h3>
+            <ul>
+                <li>Full AC & Musik</li>
+                <li>Selimut & Bantal</li>
+                <li>Kursi Sleeper</li>
+                <li>Makan 1 kali & Snack
+                    <ul>
+                        <li>Air Mineral</li>
+                        <li>Roti Coklat</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+    
+        <div style="text-align: left;">
+            <h3 style="margin-top: 0;">Sedia Jajanan selama perjalanan</h3>
+            <ul>
+                <li>Snack Ringan</li>
+                <li>Kopi & Teh</li>
+                <li>Nasi Goreng</li>
+                <li>Pop Mie
+                    <ul>
+                        <li>Goreng</li>
+                        <li>Kuah</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+    </div>
+
+    <img src="sleper.png" alt="Type Bis Sleeper" width="350">
+    <img src="pantry.png" alt="pantry bis" width="350">
+    
+    <h3>Rute & Jadwal Keberangatan</h3>
+    <table border="1" cellpadding="5">
+    <tr>
+        <th>No</th>
+        <th>Rute Tujuan</th>
+        <th>Jam Keberangkatan</th>
+        <th>Harga Tiket</th>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Solo - Jakarta</td>
+        <td>15:00 WIB</td>
+        <td>Rp 250.000</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Solo - Surabaya</td>
+        <td>19:00 WIB</td>
+        <td>Rp 180.000</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Solo - Bali</td>
+        <td>17:25 WIB</td>
+        <td>Rp 1.780.000</td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>Solo - Bali - Balikpapan</td>
+        <td>11:55 WIB</td>
+        <td>Rp 2.310.000</td>
+    </tr>
+     <tr>
+        <td>5</td>
+        <td>Solo - Jakarta</td>
+        <td>05:15 WIB</td>
+        <td>Rp 675.000</td>
+    </tr>
+   
+    <tr>
+    <td colspan="4" style="text-align: center;">Jadwal dapat berubah sewaktu-waktu</td>
+    </tr>
+
+    </table>
+
+    <h3>Formulir Pemesanan Tiket</h3>
+    <form>
+    <label for="nama">Nama Lengkap Penumpang:</label><br>
+    <input type="text" id="nama" name="nama"><br><br>
+
+  <!--  Option Rute & Jadwal -->
+    <label for="rute">Pilih Rute & Jadwal Keberangkatan:</label><br>
+  <select id="rute" name="rute">
+    <option value="1">Solo - Jakarta (15:00 WIB) - Rp 250.000</option>
+    <option value="2">Solo - Surabaya (19:00 WIB) - Rp 180.000</option>
+    <option value="3">Solo - Bali (17:25 WIB) - Rp 1.780.000</option>
+    <option value="4">Solo - Bali - Balikpapan (11:55 WIB) - Rp 2.310.000</option>
+    <option value="5">Solo - Jakarta (05:15 WIB) - Rp 675.000</option>
+  </select><br><br>
+
+    <label for="jumlah">Jumlah Tiket:</label><br>
+    <input type="number" id="jumlah" name="jumlah"><br><br>
+
+  <label for="metode">Metode Pembayaran:</label><br>
+    <select id="metode" name="metode">
+        <option value="transfer">Transfer Bank</option>
+        <option value="ewallet">E-Wallet</option>
+        <option value="cash">Cash</option>
+        <option value="qris">QRIS</option>
+    </select><br><br>
+
+        <input type="button" id="tombol-pesan" value="Pesan Sekarang" style="background-color: orange;">
+        <br><br>
+        <button type="button" id="tombol-tema">Ubah ke Mode Malam</button>
+    </form>
+
+    <hr>
+    <h3>Informasi Tambahan</h3>
+    <p>
+        Untuk mengecek lokasi agen resmi kami, Anda dapat mengunjungi
+        <a href="@tiyokygy" target="_blank">Instagram Agen Kami</a>.
+    </p>
+
+    <script src="script.js"></script>
+</body>
+</html>
