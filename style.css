@@ -1,3 +1,7 @@
+html {
+    scroll-behavior: smooth;
+}
+
 @import 
 url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
@@ -9,8 +13,37 @@ margin: 0;
 padding: 0;
 }
 
+/* Styling Navbar Header */
+.navbar {
+    display: flex;
+    justify-content: space-between; /* Logo di kiri, menu di kanan */
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Bayangan halus di bawah navbar */
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: #333;
+}
+
+.nav-menu a {
+    margin-left: 25px; /* Jarak antar menu */
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+/* Efek saat menu di-hover (diarahin kursor) */
+.nav-menu a:hover {
+    color: orange; 
+}
+
 header {
-    background-color: rgb(10, 2, 2);
+    background-color: rgb(202, 172, 172);
     border-bottom: 1px solid #e2e8f0;
     position: sticky;
     top: 0;

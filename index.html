@@ -10,7 +10,20 @@
     <header>
         <h2>Bright Travel</h2>
     </header>
-    <div class="grid-pengenalan">
+
+    <header class="navbar">
+    <div class="logo">BRIGHT TRAVEL</div>
+
+    <nav class="nav-menu">
+     <a href="#beranda">Beranda</a>
+     <a href="#fasilitas">Fasilitas</a>
+     <a href="#rute">Rute</a>
+     <a href="#pembayaran">Pembayaran</a>
+    </nav>
+
+    </header>
+
+   <div id="beranda" class="grid-pengenalan">
         <div class="kolom-foto">
             <img src="Bis.png" alt="Foto Bis Nusantara" width="100%">
         </div>
@@ -22,7 +35,7 @@
 </div>
 
     <div style="display: flex; flex-direction: column; align-items: center; text-align: center; width: 100%;">
-    <div style="display: flex; justify-content: center; align-items: flex-start; gap: 80px; width: 100%; padding: 40px 20px; box-sizing: border-box;">
+   <div id="fasilitas" style="display: flex; justify-content: center; align-items: flex-start; gap: 80px; width: 100%; padding: 40px 20px; box-sizing: border-box;">
         
         
         <div style="text-align: left;">
@@ -61,7 +74,7 @@
     <img src="sleper.png" alt="Type Bis Sleeper" width="350">
     <img src="pantry.png" alt="pantry bis" width="350">
     
-    <h3>Rute & Jadwal Keberangatan</h3>
+    <h3 id="rute">Rute & Jadwal Keberangatan</h3>
     <table border="1" cellpadding="5">
     <tr>
         <th>No</th>
@@ -106,7 +119,7 @@
 
     </table>
 
-    <h3>Formulir Pemesanan Tiket</h3>
+    <h3 id="pembayaran">Formulir Pemesanan Tiket</h3>
     <form>
     <label for="nama">Nama Lengkap Penumpang:</label><br>
     <input type="text" id="nama" name="nama"><br><br>
